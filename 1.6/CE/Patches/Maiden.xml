@@ -72,7 +72,6 @@
 				<value>
 					<li Class="CombatExtended.RacePropertiesExtensionCE">
 						<bodyShape>Humanoid</bodyShape>
-						<vertScale>1.15</vertScale>
 					</li>
 				</value>
 			</li>
